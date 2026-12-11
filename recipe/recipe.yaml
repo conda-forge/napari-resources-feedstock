@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.11"
-  version: "1.0.1"
+  version: "1.0.2"
 
 package:
   name: napari-resources
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/n/napari-resources/napari_resources-${{ version }}.tar.gz
-  sha256: 78985f16dee0732ecf344430aa594eb77fe778e1ea63e7c24b33b016b5e6e858
+  sha256: f9ea925ec4310583d2b5c82f1a6ce0afc05ca6da8622905d735d101e0f15df76
 
 build:
   number: 0
